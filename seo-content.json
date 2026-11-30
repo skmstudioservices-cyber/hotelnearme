@@ -1,0 +1,69 @@
+{
+  "origin": "https://hotelnearme.pages.dev",
+  "siteName": "Hotels Near Me",
+  "slug": "hotel-booking-and-check-in-guide",
+  "categoryLabel": "hotel",
+  "kicker": "Hotel booking and stay planning",
+  "title": "Booking a Hotel in India: Location, Total Price, Check-in and Safety Checklist",
+  "description": "Compare nearby hotels by location, total price, room facilities, check-in requirements, cancellation terms and guest safety before booking.",
+  "intro": "A hotel search is only the shortlist. Confirm the exact property, room type, total price, guest policies and check-in instructions through the hotel or booking provider before travelling. Details can change, particularly during holidays and major events.",
+  "guideCardTitle": "Hotel guide: booking, check-in and guest checklist",
+  "guideCardDescription": "Confirm the property, price, room facilities and check-in conditions before paying or travelling.",
+  "sections": [
+    {
+      "heading": "Verify the property and room details",
+      "body": "Confirm the property address, entrance, phone number and the room category included in the reservation. A photograph or short listing may not show the view, bed arrangement, accessibility or exact room size. Ask whether breakfast, parking, Wi-Fi, extra beds and taxes are included in the quoted price.",
+      "points": [
+        "Check the exact property address and map entrance.",
+        "Confirm room type, occupancy and bed arrangement.",
+        "Ask whether meals, parking, Wi-Fi and taxes are included.",
+        "Keep a written booking confirmation and payment receipt."
+      ]
+    },
+    {
+      "heading": "Review guest policies and check-in requirements",
+      "body": "Hotels may have rules for identification, visitors, children, pets, smoking, deposits and late arrivals. Ask which identity documents are accepted and whether every guest must be registered. Do not send identity documents or payment details to an unverified personal account; use the hotel's official contact or a recognised booking channel.",
+      "points": [
+        "Confirm check-in and check-out times and late-arrival process.",
+        "Ask about accepted identity documents and guest registration.",
+        "Review cancellation, refund, deposit and visitor policies.",
+        "Use official payment channels and keep receipts."
+      ]
+    },
+    {
+      "heading": "Check room safety and handle booking problems",
+      "body": "On arrival, check the room against the reservation and note any safety or maintenance concern. Locate reception, emergency exits and the official property contact. If the room or services materially differ from the booking, document the discrepancy and contact the hotel or booking provider promptly while preserving your booking reference.",
+      "points": [
+        "Check locks, windows, basic cleanliness and listed amenities.",
+        "Locate reception and emergency instructions.",
+        "Report a mismatch through the documented booking channel.",
+        "Keep invoices and communication records until checkout is settled."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What should I confirm before paying for a hotel booking?",
+      "a": "Verify the property, room type, occupancy, total price, taxes, cancellation policy, deposit and check-in requirements. Pay only through the official booking channel."
+    },
+    {
+      "q": "Which identity documents are accepted at hotel check-in?",
+      "a": "Requirements can vary by current rules and property process. Ask the hotel which valid identity documents it accepts for every guest before travelling."
+    },
+    {
+      "q": "Are breakfast and parking always included in the hotel price?",
+      "a": "No. Check the booking inclusions and ask about taxes, meals, parking, extra beds and other charges in writing."
+    },
+    {
+      "q": "What should I do if the room is not as booked?",
+      "a": "Document the difference and contact reception or the booking provider promptly. Keep the reservation reference, payment receipt and communication record."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Tourism, Government of India",
+      "url": "https://tourism.gov.in/",
+      "note": "Official tourism information; confirm property-specific details directly."
+    }
+  ]
+}
