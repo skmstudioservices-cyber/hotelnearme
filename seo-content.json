@@ -65,5 +65,66 @@
       "url": "https://tourism.gov.in/",
       "note": "Official tourism information; confirm property-specific details directly."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "hotel-booking-room-price-checkin-and-cancellation-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "hotel",
+      "title": "Booking a Hotel: Room Details, Total Price, Check-in and Cancellation Checks",
+      "description": "Compare hotel stays with a checklist for room details, total charges, check-in requirements, cancellation terms and location.",
+      "intro": "A hotel map pin helps you compare locations, but it does not guarantee room availability, current rates or the condition of a room. Confirm the booking terms with the property or booking platform and keep written confirmation before travelling.",
+      "sections": [
+        {
+          "heading": "Confirm the room and total booking price",
+          "body": "Check the room type, occupancy, bed configuration, included meals and taxes. Review any deposit, service fee or payment-at-property condition so the total cost is clear. Photos and descriptions may not reflect the exact room assigned, so ask the property when a particular feature matters.",
+          "points": [
+            "Confirm room type, occupancy and included amenities.",
+            "Review taxes, deposits, extra-person charges and meal terms.",
+            "Ask the property about a feature that is essential to your stay."
+          ]
+        },
+        {
+          "heading": "Read check-in, identity and cancellation conditions",
+          "body": "Check the published check-in and check-out times and ask about early arrival or late departure. Verify the identity documents accepted by the property and read the cancellation and refund rules before paying. Requirements and policies can differ by property, booking channel and date.",
+          "points": [
+            "Confirm check-in time and late-arrival arrangements.",
+            "Check the property's identity and guest policies directly.",
+            "Save the cancellation, modification and refund terms."
+          ]
+        },
+        {
+          "heading": "Check the address and arrival plan",
+          "body": "Verify the full address, entrance and route, especially when several hotels share similar names or a property is inside a larger complex. Ask about parking, accessibility and transport options. Keep the booking reference and official contact details available, and avoid sending sensitive payment credentials through unsolicited messages.",
+          "points": [
+            "Match the hotel name and full address with the confirmation.",
+            "Confirm the entrance, parking and accessibility arrangements.",
+            "Use the booking platform or hotel's official contact for changes."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does a hotel listing guarantee a room is available?",
+          "a": "No. Availability and rates change. Confirm the exact dates, room type and total price through the property or booking platform."
+        },
+        {
+          "q": "What should I check before paying for a hotel?",
+          "a": "Review total charges, taxes, deposits, cancellation rules, guest policies and the room details in the booking confirmation."
+        },
+        {
+          "q": "Can I assume early check-in is included?",
+          "a": "No. Ask the property to confirm early check-in and any associated charge in writing."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Tourism, Government of India",
+          "url": "https://tourism.gov.in/",
+          "note": "Official tourism information; confirm property-specific details directly."
+        }
+      ]
+    }
   ]
 }
